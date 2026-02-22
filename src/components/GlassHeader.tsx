@@ -52,7 +52,7 @@ const GlassHeader: React.FC = () => {
             <div className="relative">
               <div className="absolute inset-0 bg-white/10 rounded-xl blur-sm" />
               <img 
-                src="/logo.png" 
+                src="/naturesnest/logo.png" 
                 alt={schoolInfo.name} 
                 className="relative h-20 w-auto drop-shadow-lg"
               />

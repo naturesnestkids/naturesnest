@@ -155,11 +155,7 @@ const Footer: React.FC = () => {
             <p className="text-[#8C877D] text-sm">
               © {currentYear} {schoolInfo.name}. All rights reserved.
             </p>
-            <p className="text-[#8C877D] text-sm flex items-center gap-1">
-              Made with{" "}
-              <Heart className="w-4 h-4 text-red-400 fill-red-400" /> for little
-              learners
-            </p>
+
           </div>
         </div>
       </div>

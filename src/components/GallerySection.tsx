@@ -9,18 +9,18 @@ type MediaItem = {
 };
 
 const galleryMedia: MediaItem[] = [
-  { src: "/gallery/gallery-1.jpg", caption: "Our happy moments", type: "image" },
-  { src: "/gallery/gallery-2.mp4", caption: "Learning through play", type: "video" },
-  { src: "/gallery/gallery-3.mp4", caption: "Fun activities", type: "video" },
-  { src: "/gallery/gallery-4.mp4", caption: "Creative time", type: "video" },
-  { src: "/gallery/gallery-5.mp4", caption: "Together we grow", type: "video" },
-  { src: "/gallery/gallery-6.jpeg", caption: "Joyful learning", type: "image" },
-  { src: "/gallery/gallery-7.jpeg", caption: "Exploring nature", type: "image" },
-  { src: "/gallery/gallery-8.jpeg", caption: "Little achievers", type: "image" },
-  { src: "/gallery/gallery-9.mp4", caption: "Art & creativity", type: "video" },
-  { src: "/gallery/gallery-10.mp4", caption: "Outdoor adventures", type: "video" },
-  { src: "/gallery/gallery-11.mp4", caption: "Story time", type: "video" },
-  { src: "/gallery/gallery-12.mp4", caption: "Dance & movement", type: "video" },
+  { src: "/naturesnest/gallery/gallery-1.jpg", caption: "Our happy moments", type: "image" },
+  { src: "/naturesnest/gallery/gallery-2.mp4", caption: "Learning through play", type: "video" },
+  { src: "/naturesnest/gallery/gallery-3.mp4", caption: "Fun activities", type: "video" },
+  { src: "/naturesnest/gallery/gallery-4.mp4", caption: "Creative time", type: "video" },
+  { src: "/naturesnest/gallery/gallery-5.mp4", caption: "Together we grow", type: "video" },
+  { src: "/naturesnest/gallery/gallery-6.jpeg", caption: "Joyful learning", type: "image" },
+  { src: "/naturesnest/gallery/gallery-7.jpeg", caption: "Exploring nature", type: "image" },
+  { src: "/naturesnest/gallery/gallery-8.jpeg", caption: "Little achievers", type: "image" },
+  { src: "/naturesnest/gallery/gallery-9.mp4", caption: "Art & creativity", type: "video" },
+  { src: "/naturesnest/gallery/gallery-10.mp4", caption: "Outdoor adventures", type: "video" },
+  { src: "/naturesnest/gallery/gallery-11.mp4", caption: "Story time", type: "video" },
+  { src: "/naturesnest/gallery/gallery-12.mp4", caption: "Dance & movement", type: "video" },
 ];
 
 const GallerySection: React.FC = () => {

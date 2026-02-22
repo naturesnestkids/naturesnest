@@ -130,7 +130,7 @@ const HeroSection: React.FC = () => {
                 className="absolute left-0 top-4 w-[58%] z-10"
               >
                 <img 
-                  src="/hero-boy.jpg" 
+                  src="/naturesnest/hero-boy.jpg" 
                   alt="Boy playing with green mask" 
                   className="w-full h-auto rounded-2xl shadow-2xl"
                 />
@@ -144,7 +144,7 @@ const HeroSection: React.FC = () => {
                 className="absolute right-0 top-[30%] w-[58%] z-20"
               >
                 <img 
-                  src="/hero-girl.jpg" 
+                  src="/naturesnest/hero-girl.jpg" 
                   alt="Girl playing with bubbles" 
                   className="w-full h-auto rounded-2xl shadow-2xl"
                 />
