@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="avatarBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#93c5fd"/>
+      <stop offset="100%" style="stop-color:#60a5fa"/>
+    </linearGradient>
+  </defs>
+  
+  <circle cx="60" cy="60" r="60" fill="url(#avatarBg2)"/>
+  
+  <!-- Face -->
+  <circle cx="60" cy="55" r="35" fill="#fde68a"/>
+  
+  <!-- Hair -->
+  <ellipse cx="60" cy="35" rx="32" ry="20" fill="#92400e"/>
+  <rect x="28" y="30" width="64" height="15" fill="#92400e"/>
+  
+  <!-- Beard -->
+  <path d="M35 65 Q40 90 60 95 Q80 90 85 65" fill="#92400e"/>
+  
+  <!-- Eyes -->
+  <circle cx="48" cy="50" r="5" fill="#1f2937"/>
+  <circle cx="72" cy="50" r="5" fill="#1f2937"/>
+  <circle cx="50" cy="48" r="2" fill="white"/>
+  <circle cx="74" cy="48" r="2" fill="white"/>
+  
+  <!-- Glasses -->
+  <circle cx="48" cy="50" r="12" stroke="#374151" stroke-width="3" fill="none"/>
+  <circle cx="72" cy="50" r="12" stroke="#374151" stroke-width="3" fill="none"/>
+  <line x1="60" y1="50" x2="60" y2="50" stroke="#374151" stroke-width="3"/>
+  <line x1="36" y1="48" x2="28" y2="45" stroke="#374151" stroke-width="3"/>
+  <line x1="84" y1="48" x2="92" y2="45" stroke="#374151" stroke-width="3"/>
+  
+  <!-- Smile -->
+  <path d="M50 72 Q60 78 70 72" stroke="#1f2937" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

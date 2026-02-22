@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" fill="none">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d1fae5"/>
+      <stop offset="100%" style="stop-color:#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="300" height="200" rx="20" fill="url(#bgGrad4)"/>
+  
+  <!-- Soccer ball -->
+  <g transform="translate(60, 100)">
+    <circle cx="40" cy="40" r="35" fill="white" stroke="#374151" stroke-width="2"/>
+    <path d="M40 5 L50 25 L70 25 L55 40 L62 60 L40 50 L18 60 L25 40 L10 25 L30 25 Z" fill="#1f2937"/>
+  </g>
+  
+  <!-- Jump rope -->
+  <g transform="translate(140, 40)">
+    <path d="M0 100 Q40 20 80 100" stroke="#ef4444" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="-8" y="95" width="16" height="35" rx="4" fill="#fbbf24"/>
+    <rect x="72" y="95" width="16" height="35" rx="4" fill="#fbbf24"/>
+  </g>
+  
+  <!-- Bouncing balls -->
+  <circle cx="250" cy="60" r="20" fill="#3b82f6"/>
+  <ellipse cx="250" cy="85" rx="15" ry="5" fill="rgba(0,0,0,0.1)"/>
+  
+  <circle cx="240" cy="140" r="15" fill="#f472b6"/>
+  <ellipse cx="240" cy="158" rx="12" ry="4" fill="rgba(0,0,0,0.1)"/>
+  
+  <!-- Stars for energy -->
+  <g fill="#fbbf24">
+    <polygon points="180,30 183,40 193,40 185,47 188,57 180,51 172,57 175,47 167,40 177,40"/>
+    <polygon points="270,110 272,117 280,117 274,122 276,130 270,126 264,130 266,122 260,117 268,117" transform="scale(0.8) translate(60, 20)"/>
+  </g>
+</svg>
